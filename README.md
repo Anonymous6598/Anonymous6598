@@ -2,24 +2,8 @@
 
 ## About me
 
-- 👀 I’m interested in AI, fullstack, desktop development, IoT and smart cities.
-- 🦾 I'm professional in Python(customtkinter, tkinter, transformers(huggingface), intel npu acceleration library and OpenVino genai).
-- 💻 I use Windows 11 enterprise (main laptop), Arch linux (Hyperland) (Hyper-V), Ubuntu 24.02 lts (Hyper-V), Endavour OS (Hyper-V) and Linux Mint (second laptop).
-- 📝 I'm currently styding at university (CS student).
-- 🧑‍💻 I like coding, androids, vm and Linux.
-
-## Aditional info
-
-If somebody is very ambitious, I'll be glad to see him as a friend
-
-## Donations
-
-If you like me projects, you can donate me. 
-
-You can either press the button or scan the QR-Code.
-
-### Button
-<a href="https://www.buymeacoffee.com/anonymous6598" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-green.png" alt="Buy Me A Coffee" height="41" width="174"></a>
-
-### QR-Code
-![bmc_qr](https://github.com/user-attachments/assets/dc2322c8-0e42-41ba-a8ba-2bc6e072233f)
+- 👀 I’m interested in Artificial Intelligence, Machine Learning, Deep Learning, Data Science and Data Engineering.
+- 🦾 I'm good at Python, especially scikit-learn, pandas, numpy, scipy, transformers from HuggingFace, OpenVino and OpenVino genai.
+- 💻 I use Windows 11 enterprise (main laptop), Arch Linux (Hyper-V).
+- 📝 I'm currently styding at university (CS student, bachelor).
+- 🧑‍💻 I like coding, experimenting, analizing and Linux.
